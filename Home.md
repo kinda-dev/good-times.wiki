@@ -4,6 +4,6 @@ Welcome to the Good Times wiki!
 
 [Background and Overview](https://github.com/kinda-dev/good-times/wiki/Background-and-Overview)
 
-[Functionality and MVPs]()
+[MVPs List](https://github.com/kinda-dev/good-times/wiki/MVP-list)
 
 [Technologies and Technical Challenges](https://github.com/kinda-dev/good-times/wiki/Technologies-and-Technical-Challenges)
