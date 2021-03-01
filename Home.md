@@ -7,3 +7,5 @@ Welcome to the Good Times wiki!
 [MVPs List](https://github.com/kinda-dev/good-times/wiki/MVP-list)
 
 [Technologies and Technical Challenges](https://github.com/kinda-dev/good-times/wiki/Technologies-and-Technical-Challenges)
+
+[Project Wireframes]()
