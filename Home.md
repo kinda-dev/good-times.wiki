@@ -6,4 +6,4 @@ Welcome to the Good Times wiki!
 
 [Functionality and MVPs]()
 
-[Technologies and Technical Challenges]()
+[Technologies and Technical Challenges](https://github.com/kinda-dev/good-times/wiki/Technologies-and-Technical-Challenges)
