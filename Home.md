@@ -8,4 +8,4 @@ Welcome to the Good Times wiki!
 
 [Technologies and Technical Challenges](https://github.com/kinda-dev/good-times/wiki/Technologies-and-Technical-Challenges)
 
-[Project Wireframes]()
+[Project Wireframes](https://github.com/kinda-dev/good-times/wiki/Project-Wireframes)
